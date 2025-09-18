@@ -1,0 +1,3 @@
+rules:
+- id: insecure
+  pattern: eval(...)  # To trigger scan

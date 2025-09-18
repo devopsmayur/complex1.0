@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: insecure-pod
+spec:
+  containers:
+  - name: container
+    image: nginx
+    securityContext:
+      privileged: true  # Insecure privilege

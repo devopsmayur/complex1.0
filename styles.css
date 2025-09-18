@@ -1,0 +1,2 @@
+body { color: red; }  /* Missing semicolon */
+div { margin: 10 px; }  /* Invalid unit */
